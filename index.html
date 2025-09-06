@@ -1,0 +1,595 @@
+<html lang="en"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Proper — Modern Real Estate Living</title>
+  
+    <!-- Inter font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet">
+  
+    <!-- Tailwind CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+  
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+  
+    <meta name="description" content="Discover modern apartments with safe living, peaceful locations, and great starting prices. Reserve your new home at Proper.">
+  </head>
+  <body class="antialiased text-neutral-900 bg-white" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji;">
+    <!-- Header -->
+    <header class="fixed inset-x-0 top-0 z-50 backdrop-blur bg-white/70 border-b border-neutral-200">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex h-16 items-center justify-between">
+          <a href="#" class="flex items-center gap-3">
+            <span class="inline-flex h-9 w-9 items-center justify-center rounded-md bg-neutral-900 text-white">
+              <i data-lucide="home" class="h-5 w-5"></i>
+            </span>
+            <span class="text-lg font-semibold tracking-tight">Proper.</span>
+          </a>
+  
+          <nav class="hidden md:flex items-center gap-8">
+            <a href="#about" class="text-sm font-medium text-neutral-600 hover:text-neutral-900">About</a>
+            <a href="#gallery" class="text-sm font-medium text-neutral-600 hover:text-neutral-900">Gallery</a>
+            <a href="#pricing" class="text-sm font-medium text-neutral-600 hover:text-neutral-900">Pricing</a>
+            <a href="#faq" class="text-sm font-medium text-neutral-600 hover:text-neutral-900">FAQ</a>
+            <a href="#contact" class="text-sm font-medium text-neutral-600 hover:text-neutral-900">Contact</a>
+          </nav>
+  
+          <div class="hidden md:flex items-center gap-3">
+            <a href="tel:+1234567890" class="text-sm font-medium text-neutral-700 hover:text-neutral-900">+1 (234) 567-890</a>
+            <a href="#contact" class="inline-flex items-center gap-2 rounded-md bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-800">
+              <i data-lucide="mail" class="h-4 w-4"></i>
+              Get in touch
+            </a>
+          </div>
+  
+          <button id="mobileMenuBtn" class="md:hidden inline-flex h-10 w-10 items-center justify-center rounded-md border border-neutral-300 text-neutral-700">
+            <i data-lucide="menu" class="h-5 w-5"></i>
+          </button>
+        </div>
+      </div>
+  
+      <!-- Mobile Menu -->
+      <div id="mobileMenu" class="md:hidden hidden border-t border-neutral-200 bg-white">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-4 space-y-2">
+          <a href="#about" class="block text-sm font-medium text-neutral-700">About</a>
+          <a href="#gallery" class="block text-sm font-medium text-neutral-700">Gallery</a>
+          <a href="#pricing" class="block text-sm font-medium text-neutral-700">Pricing</a>
+          <a href="#faq" class="block text-sm font-medium text-neutral-700">FAQ</a>
+          <a href="#contact" class="block text-sm font-medium text-neutral-700">Contact</a>
+          <a href="tel:+1234567890" class="inline-flex items-center gap-2 rounded-md bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-800">
+            <i data-lucide="phone" class="h-4 w-4"></i>
+            +1 (234) 567-890
+          </a>
+        </div>
+      </div>
+    </header>
+  
+    <!-- Hero -->
+    <section class="relative pt-24 pb-12 sm:pb-16">
+      <div class="absolute inset-0 -z-10">
+        <img src="images/hero-bg.jpg" alt="Modern property exterior" class="h-full w-full object-cover">
+        <div class="absolute inset-0 bg-neutral-900/60"></div>
+        <div class="absolute inset-0 bg-gradient-to-b from-neutral-900/10 via-neutral-900/40 to-neutral-900/80"></div>
+      </div>
+  
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl py-24 sm:py-28">
+          <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-white">
+            Get Ready. We’re finishing!
+          </h1>
+          <p class="mt-4 text-base sm:text-lg text-neutral-200">
+            Premium apartments crafted for comfort, light, and modern living. Join the waitlist to receive launch updates and pre‑sale access.
+          </p>
+  
+          <form id="heroForm" class="mt-8 flex w-full max-w-lg items-center gap-3">
+            <div class="flex-1">
+              <label for="heroEmail" class="sr-only">Email</label>
+              <input id="heroEmail" type="email" required="" placeholder="Enter your email for the latest news" class="w-full rounded-md border border-white/20 bg-white/10 px-4 py-3 text-white placeholder:text-neutral-300 focus:outline-none focus:ring-2 focus:ring-white/50">
+            </div>
+            <button type="submit" class="inline-flex items-center gap-2 rounded-md bg-white px-5 py-3 text-sm font-medium text-neutral-900 hover:bg-neutral-100">
+              <i data-lucide="send" class="h-4 w-4"></i>
+              Notify me
+            </button>
+          </form>
+  
+          <p id="heroMsg" class="mt-3 hidden text-sm text-emerald-300">Thanks! We’ll be in touch shortly.</p>
+        </div>
+      </div>
+  
+      <!-- Feature Bar -->
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-xl border border-white/10 bg-white/5 p-6 text-white backdrop-blur">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-white/10">
+                <i data-lucide="shield" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-base font-semibold tracking-tight">Modern &amp; Safe Living</h3>
+            </div>
+            <p class="mt-3 text-sm text-neutral-200">Secure access, eco materials, and timeless architecture engineered for life.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 bg-white/5 p-6 text-white backdrop-blur">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-white/10">
+                <i data-lucide="map-pin" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-base font-semibold tracking-tight">Peaceful Location</h3>
+            </div>
+            <p class="mt-3 text-sm text-neutral-200">Quiet neighborhood with quick access to parks, cafés, and transit.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 bg-white/5 p-6 text-white backdrop-blur">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-white/10">
+                <i data-lucide="badge-dollar-sign" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-base font-semibold tracking-tight">Great Starting Prices</h3>
+            </div>
+            <p class="mt-3 text-sm text-neutral-200">Flexible payment plans and exclusive pre‑launch incentives.</p>
+          </div>
+          <div class="rounded-xl border border-white/10 bg-white/5 p-6 text-white backdrop-blur">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-white/10">
+                <i data-lucide="sparkles" class="h-5 w-5"></i>
+              </span>
+              <h3 class="text-base font-semibold tracking-tight">Smart Amenities</h3>
+            </div>
+            <p class="mt-3 text-sm text-neutral-200">EV chargers, co‑working lounge, and landscaped courtyards.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- About -->
+    <section id="about" class="pt-24 lg:pt-28">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 gap-12 lg:grid-cols-2">
+          <div>
+            <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-neutral-900">About the project.</h2>
+            <p class="mt-4 text-neutral-600">
+              Sunlit interiors and efficient plans. Materials chosen for longevity and warmth. From intimate 2‑room homes to expansive family layouts, each residence balances privacy with openness.
+            </p>
+            <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2">
+              <div class="flex items-start gap-3">
+                <span class="mt-1 inline-flex h-8 w-8 items-center justify-center rounded-md bg-neutral-100 text-neutral-900">
+                  <i data-lucide="tree-deciduous" class="h-4 w-4"></i>
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-neutral-900">Green courtyards</p>
+                  <p class="text-sm text-neutral-600">Native planting, natural shade, and social pockets.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="mt-1 inline-flex h-8 w-8 items-center justify-center rounded-md bg-neutral-100 text-neutral-900">
+                  <i data-lucide="sun" class="h-4 w-4"></i>
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-neutral-900">Bright interiors</p>
+                  <p class="text-sm text-neutral-600">Floor‑to‑ceiling glazing, optimal orientation.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="mt-1 inline-flex h-8 w-8 items-center justify-center rounded-md bg-neutral-100 text-neutral-900">
+                  <i data-lucide="key-round" class="h-4 w-4"></i>
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-neutral-900">Private storage</p>
+                  <p class="text-sm text-neutral-600">Dedicated lockers and bike rooms on site.</p>
+                </div>
+              </div>
+              <div class="flex items-start gap-3">
+                <span class="mt-1 inline-flex h-8 w-8 items-center justify-center rounded-md bg-neutral-100 text-neutral-900">
+                  <i data-lucide="droplets" class="h-4 w-4"></i>
+                </span>
+                <div>
+                  <p class="text-sm font-medium text-neutral-900">Sustainable systems</p>
+                  <p class="text-sm text-neutral-600">Water‑saving fixtures and high‑efficiency HVAC.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+  
+          <!-- Video Card -->
+          <div class="relative">
+            <div class="group relative overflow-hidden rounded-xl border border-neutral-200">
+              <!-- Video Thumbnail (shown by default) -->
+              <div id="videoThumbnail" class="relative">
+                <img src="images/video-card.jpg" alt="Project video presentation" class="h-80 w-full object-cover sm:h-full">
+                <button id="playVideo" class="absolute inset-0 m-auto h-14 w-14 rounded-full bg-white/90 text-neutral-900 ring-1 ring-neutral-300 backdrop-blur transition hover:bg-white">
+                  <i data-lucide="play" class="m-auto h-6 w-6"></i>
+                </button>
+                <div class="pointer-events-none absolute inset-0 bg-gradient-to-t from-neutral-900/0 to-neutral-900/20"></div>
+              </div>
+              <!-- Video Player (hidden by default) -->
+              <div id="videoPlayer" class="hidden">
+                <iframe 
+                  class="h-80 w-full sm:h-full" 
+                  src="" 
+                  title="Project video" 
+                  allow="autoplay; encrypted-media" 
+                  allowfullscreen="">
+                </iframe>
+                <button id="closeVideo" class="absolute top-4 right-4 h-8 w-8 rounded-full bg-black/50 text-white hover:bg-black/70 transition">
+                  <i data-lucide="x" class="m-auto h-4 w-4"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Highlights -->
+    <section class="py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-16">
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center">
+          <div class="order-2 lg:order-1">
+            <h3 class="text-2xl sm:text-3xl font-semibold tracking-tight">Architecture &amp; Design</h3>
+            <p class="mt-3 text-neutral-600">A calm material palette with natural wood, textured stone, and clean lines. Generous balconies expand living spaces into the outdoors.</p>
+          </div>
+          <div class="order-1 lg:order-2">
+            <img src="images/architecture.jpg" alt="Architecture detail" class="w-full rounded-xl border border-neutral-200 object-cover">
+          </div>
+        </div>
+  
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center">
+          <div>
+            <img src="images/interior.jpg" alt="Interior living space" class="w-full rounded-xl border border-neutral-200 object-cover">
+          </div>
+          <div>
+            <h3 class="text-2xl sm:text-3xl font-semibold tracking-tight">Warm &amp; Cozy Interiors</h3>
+            <p class="mt-3 text-neutral-600">Thoughtful layouts, crafted cabinetry, and acoustic comfort. Kitchens equipped with energy‑efficient appliances.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Gallery -->
+    <section id="gallery" class="py-20 border-t border-neutral-200">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="flex items-end justify-between">
+          <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Gallery.</h2>
+          <a href="#" class="text-sm font-medium text-neutral-700 hover:text-neutral-900">Catalog</a>
+        </div>
+  
+        <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          <img src="images/gallery-1.jpg" alt="Exterior view" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
+          <img src="images/gallery-2.jpg" alt="Kitchen interior" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
+          <img src="images/gallery-3.jpg" alt="Bedroom design" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
+          <img src="images/gallery-4.jpg" alt="Living room" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
+          <img src="images/gallery-5.jpg" alt="Modern kitchen" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
+          <img src="images/gallery-6.jpg" alt="Facade closeup" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
+        </div>
+      </div>
+    </section>
+  
+    <!-- Pricing -->
+    <section id="pricing" class="py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Pricing.</h2>
+        <div class="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-4">
+          <div class="rounded-xl border border-neutral-200 p-6">
+            <h3 class="text-base font-medium text-neutral-900">Choose your apartment</h3>
+            <p class="mt-2 text-sm text-neutral-600">New prices</p>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-700">
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600"></i> Flexible financing</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600"></i> Parking options</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600"></i> Storage units</li>
+              <li class="flex items-center gap-2"><i data-lucide="check" class="h-4 w-4 text-emerald-600"></i> On‑site concierge</li>
+            </ul>
+            <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-md bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-800">
+              <i data-lucide="message-square" class="h-4 w-4"></i> Ask an agent
+            </a>
+          </div>
+  
+          <!-- Card 1 -->
+          <div class="rounded-xl border border-neutral-200 p-6">
+            <p class="text-sm font-medium text-neutral-700">2 Room Apartment</p>
+            <div class="mt-2 flex items-baseline gap-2">
+              <span class="text-3xl font-semibold tracking-tight">$195,000</span>
+              <span class="text-xs text-neutral-500">from</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-700">
+              <li class="flex items-center gap-2"><i data-lucide="square" class="h-4 w-4"></i> 58–66 m²</li>
+              <li class="flex items-center gap-2"><i data-lucide="sun" class="h-4 w-4"></i> South / East</li>
+              <li class="flex items-center gap-2"><i data-lucide="car" class="h-4 w-4"></i> Parking optional</li>
+            </ul>
+            <div class="mt-6 flex items-center gap-3">
+              <a href="#" class="rounded-md border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:bg-neutral-50">Apartment details</a>
+              <a href="#contact" class="inline-flex items-center gap-2 rounded-md bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-800">
+                <i data-lucide="phone" class="h-4 w-4"></i> Contact
+              </a>
+            </div>
+          </div>
+  
+          <!-- Card 2 (Featured) -->
+          <div class="relative rounded-xl border-2 border-neutral-900 p-6">
+            <span class="absolute -top-3 left-4 rounded-full bg-neutral-900 px-2 py-1 text-[11px] font-medium tracking-tight text-white">Most popular</span>
+            <p class="text-sm font-medium text-neutral-900">3 Room Apartment</p>
+            <div class="mt-2 flex items-baseline gap-2">
+              <span class="text-3xl font-semibold tracking-tight">$210,000</span>
+              <span class="text-xs text-neutral-500">from</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-700">
+              <li class="flex items-center gap-2"><i data-lucide="square" class="h-4 w-4"></i> 74–86 m²</li>
+              <li class="flex items-center gap-2"><i data-lucide="sun" class="h-4 w-4"></i> Dual aspect</li>
+              <li class="flex items-center gap-2"><i data-lucide="trees" class="h-4 w-4"></i> Courtyard view</li>
+            </ul>
+            <div class="mt-6 flex items-center gap-3">
+              <a href="#" class="rounded-md border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:bg-neutral-50">Apartment details</a>
+              <a href="#contact" class="inline-flex items-center gap-2 rounded-md bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-800">
+                <i data-lucide="phone" class="h-4 w-4"></i> Contact
+              </a>
+            </div>
+          </div>
+  
+          <!-- Card 3 -->
+          <div class="rounded-xl border border-neutral-200 p-6">
+            <p class="text-sm font-medium text-neutral-700">4 Room Apartment</p>
+            <div class="mt-2 flex items-baseline gap-2">
+              <span class="text-3xl font-semibold tracking-tight">$310,000</span>
+              <span class="text-xs text-neutral-500">from</span>
+            </div>
+            <ul class="mt-4 space-y-2 text-sm text-neutral-700">
+              <li class="flex items-center gap-2"><i data-lucide="square" class="h-4 w-4"></i> 96–114 m²</li>
+              <li class="flex items-center gap-2"><i data-lucide="bed-double" class="h-4 w-4"></i> 3 Bedrooms</li>
+              <li class="flex items-center gap-2"><i data-lucide="building-2" class="h-4 w-4"></i> Top floors</li>
+            </ul>
+            <div class="mt-6 flex items-center gap-3">
+              <a href="#" class="rounded-md border border-neutral-300 px-4 py-2 text-sm font-medium text-neutral-700 hover:bg-neutral-50">Apartment details</a>
+              <a href="#contact" class="inline-flex items-center gap-2 rounded-md bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-800">
+                <i data-lucide="phone" class="h-4 w-4"></i> Contact
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Testimonial -->
+    <section class="py-20 bg-neutral-950">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-[url('images/hero-bg.jpg')] bg-cover bg-center">
+          <div class="absolute inset-0 bg-neutral-900/80"></div>
+          <div class="relative p-10 sm:p-16">
+            <i data-lucide="quote" class="h-8 w-8 text-neutral-400"></i>
+            <p class="mt-6 max-w-3xl text-xl sm:text-2xl font-medium tracking-tight text-white">
+              “A thoughtful balance of architecture and comfort. The layouts feel intuitive and the finishes are timeless. It’s the kind of home that gets better every day.”
+            </p>
+            <p class="mt-4 text-sm text-neutral-300">Prospective Buyer</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- FAQ -->
+    <section id="faq" class="py-20">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">FAQ.</h2>
+        <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
+          <div class="md:col-span-2 rounded-xl border border-neutral-200 p-6">
+            <details class="group">
+              <summary class="flex cursor-pointer items-center justify-between text-sm font-medium text-neutral-900">
+                What’s included in standard finishes?
+                <i data-lucide="chevron-down" class="h-4 w-4 transition group-open:rotate-180"></i>
+              </summary>
+              <p class="mt-3 text-sm text-neutral-600">Engineered flooring, quartz countertops, soft‑close cabinetry, and energy‑efficient appliances. Upgrades are available.</p>
+            </details>
+            <hr class="my-4 border-neutral-200">
+            <details class="group">
+              <summary class="flex cursor-pointer items-center justify-between text-sm font-medium text-neutral-900">
+                Are pets allowed?
+                <i data-lucide="chevron-down" class="h-4 w-4 transition group-open:rotate-180"></i>
+              </summary>
+              <p class="mt-3 text-sm text-neutral-600">Yes, pet‑friendly with designated outdoor areas. Breed and size policies apply.</p>
+            </details>
+            <hr class="my-4 border-neutral-200">
+            <details class="group">
+              <summary class="flex cursor-pointer items-center justify-between text-sm font-medium text-neutral-900">
+                When is completion?
+                <i data-lucide="chevron-down" class="h-4 w-4 transition group-open:rotate-180"></i>
+              </summary>
+              <p class="mt-3 text-sm text-neutral-600">Targeting Q4 this year. Register for construction updates and early handover schedules.</p>
+            </details>
+          </div>
+          <div class="rounded-xl border border-neutral-200 p-6">
+            <p class="text-sm font-medium text-neutral-900">Subscribe to our newsletter</p>
+            <p class="mt-1 text-sm text-neutral-600">Early pricing, plan releases, and event invites.</p>
+            <form id="faqForm" class="mt-4 space-y-3">
+              <input type="email" required="" placeholder="Your email" class="w-full rounded-md border border-neutral-300 px-4 py-2 text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900/20">
+              <button class="inline-flex w-full items-center justify-center gap-2 rounded-md bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-800">
+                <i data-lucide="send" class="h-4 w-4"></i> Subscribe
+              </button>
+              <p id="faqMsg" class="hidden text-sm text-emerald-600">You’re on the list!</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Contact -->
+    <section id="contact" class="py-20 border-t border-neutral-200">
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Contact.</h2>
+        <div class="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-3">
+          <!-- Map -->
+          <div class="lg:col-span-2 rounded-xl border border-neutral-200 p-2">
+            <iframe 
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3022.9663095343008!2d-74.00425878459418!3d40.74844097932681!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9b3117469%3A0xd134e199a405a163!2sEmpire%20State%20Building!5e0!3m2!1sen!2sus!4v1635151227785!5m2!1sen!2sus"
+              width="100%" 
+              height="380" 
+              style="border:0; border-radius: 8px;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Property Location Map">
+            </iframe>
+          </div>
+  
+          <!-- Form -->
+          <div class="rounded-xl border border-neutral-200 p-6">
+            <p class="text-sm font-medium text-neutral-900">Contact form</p>
+            <form id="contactForm" class="mt-4 space-y-3">
+              <input type="text" required="" placeholder="Your name" class="w-full rounded-md border border-neutral-300 px-4 py-2 text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900/20">
+              <input type="email" required="" placeholder="Your email" class="w-full rounded-md border border-neutral-300 px-4 py-2 text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900/20">
+              <textarea rows="4" required="" placeholder="Your message" class="w-full rounded-md border border-neutral-300 px-4 py-2 text-neutral-900 placeholder:text-neutral-500 focus:outline-none focus:ring-2 focus:ring-neutral-900/20"></textarea>
+              <button class="inline-flex w-full items-center justify-center gap-2 rounded-md bg-neutral-900 px-4 py-2 text-sm font-medium text-white hover:bg-neutral-800">
+                <i data-lucide="send" class="h-4 w-4"></i> Send message
+              </button>
+              <p id="contactMsg" class="hidden text-sm text-emerald-600">Thanks! We’ll reply within 24 hours.</p>
+            </form>
+  
+            <div class="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+              <div>
+                <p class="text-sm font-medium text-neutral-900">Address</p>
+                <p class="mt-1 text-sm text-neutral-600">45 Meadow Lane<br>Greenview, CA 94000</p>
+              </div>
+              <div>
+                <p class="text-sm font-medium text-neutral-900">Social</p>
+                <div class="mt-1 flex items-center gap-3 text-neutral-700">
+                  <a href="#" aria-label="Instagram" class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-neutral-300 hover:bg-neutral-50"><i data-lucide="instagram" class="h-4 w-4"></i></a>
+                  <a href="#" aria-label="Twitter" class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-neutral-300 hover:bg-neutral-50"><i data-lucide="twitter" class="h-4 w-4"></i></a>
+                  <a href="#" aria-label="LinkedIn" class="inline-flex h-8 w-8 items-center justify-center rounded-full border border-neutral-300 hover:bg-neutral-50"><i data-lucide="linkedin" class="h-4 w-4"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+  
+        <!-- Logos -->
+        <div class="mt-14 grid grid-cols-2 items-center gap-6 border-t border-neutral-200 pt-8 sm:grid-cols-3 lg:grid-cols-6">
+          <div class="flex items-center justify-center text-neutral-400">Aster</div>
+          <div class="flex items-center justify-center text-neutral-400">Lento</div>
+          <div class="flex items-center justify-center text-neutral-400">Gallery</div>
+          <div class="flex items-center justify-center text-neutral-400">Nimbus</div>
+          <div class="flex items-center justify-center text-neutral-400">Square</div>
+          <div class="flex items-center justify-center text-neutral-400">North</div>
+        </div>
+      </div>
+    </section>
+  
+    <!-- Closing -->
+    <section class="relative">
+      <div class="absolute inset-0 -z-10">
+        <img src="images/closing-bg.jpg" alt="Evening exterior" class="h-full w-full object-cover">
+        <div class="absolute inset-0 bg-neutral-900/75"></div>
+      </div>
+      <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 py-20">
+        <div class="grid grid-cols-1 gap-10 text-white lg:grid-cols-2">
+          <div>
+            <h3 class="text-3xl sm:text-4xl font-semibold tracking-tight">Proper.</h3>
+            <p class="mt-4 text-neutral-200">Timeless homes designed for real life. Register for private viewings and pre‑sale opportunities.</p>
+            <a href="#contact" class="mt-6 inline-flex items-center gap-2 rounded-md bg-white px-4 py-2 text-sm font-medium text-neutral-900 hover:bg-neutral-100">
+              <i data-lucide="calendar" class="h-4 w-4"></i> Book a tour
+            </a>
+          </div>
+          <div class="grid grid-cols-4 gap-6">
+            <div class="col-span-2 rounded-xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+              <p class="text-3xl font-semibold tracking-tight">54</p>
+              <p class="mt-1 text-sm text-neutral-200">Properties</p>
+            </div>
+            <div class="col-span-2 rounded-xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+              <p class="text-3xl font-semibold tracking-tight">21</p>
+              <p class="mt-1 text-sm text-neutral-200">Employees</p>
+            </div>
+            <div class="col-span-2 rounded-xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+              <p class="text-3xl font-semibold tracking-tight">48</p>
+              <p class="mt-1 text-sm text-neutral-200">Referrals</p>
+            </div>
+            <div class="col-span-2 rounded-xl border border-white/10 bg-white/5 p-6 backdrop-blur">
+              <p class="text-3xl font-semibold tracking-tight">17</p>
+              <p class="mt-1 text-sm text-neutral-200">Patios</p>
+            </div>
+          </div>
+        </div>
+        <div class="mt-10 flex items-center justify-between text-sm text-neutral-300">
+          <p>© <span id="year"></span> Proper Development. All rights reserved.</p>
+          <div class="flex items-center gap-6">
+            <a href="#" class="hover:text-white">Privacy</a>
+            <a href="#" class="hover:text-white">Terms</a>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Back to top -->
+      <button id="toTop" class="fixed bottom-6 right-6 inline-flex h-10 w-10 items-center justify-center rounded-full border border-neutral-300 bg-white text-neutral-900 shadow-sm hover:bg-neutral-50">
+        <i data-lucide="arrow-up" class="h-5 w-5"></i>
+      </button>
+    </section>
+  
+  
+    <script>
+      // Icons
+      window.addEventListener('DOMContentLoaded', () => {
+        if (window.lucide) lucide.createIcons();
+      });
+  
+      // Mobile menu
+      const mobileBtn = document.getElementById('mobileMenuBtn');
+      const mobileMenu = document.getElementById('mobileMenu');
+      mobileBtn?.addEventListener('click', () => {
+        mobileMenu.classList.toggle('hidden');
+        mobileBtn.innerHTML = mobileMenu.classList.contains('hidden')
+          ? '<i data-lucide="menu" class="h-5 w-5"></i>'
+          : '<i data-lucide="x" class="h-5 w-5"></i>';
+        if (window.lucide) lucide.createIcons();
+      });
+  
+      // Newsletter forms
+      const heroForm = document.getElementById('heroForm');
+      const heroMsg = document.getElementById('heroMsg');
+      heroForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        heroMsg.classList.remove('hidden');
+        heroForm.reset();
+      });
+  
+      const faqForm = document.getElementById('faqForm');
+      const faqMsg = document.getElementById('faqMsg');
+      faqForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        faqMsg.classList.remove('hidden');
+        faqForm.reset();
+      });
+  
+      const contactForm = document.getElementById('contactForm');
+      const contactMsg = document.getElementById('contactMsg');
+      contactForm?.addEventListener('submit', (e) => {
+        e.preventDefault();
+        contactMsg.classList.remove('hidden');
+        contactForm.reset();
+      });
+  
+      // Inline video player
+      const videoThumbnail = document.getElementById('videoThumbnail');
+      const videoPlayer = document.getElementById('videoPlayer');
+      const playVideo = document.getElementById('playVideo');
+      const closeVideo = document.getElementById('closeVideo');
+      const videoIframe = videoPlayer.querySelector('iframe');
+      
+      playVideo?.addEventListener('click', () => {
+        // Show video player and hide thumbnail
+        videoThumbnail.classList.add('hidden');
+        videoPlayer.classList.remove('hidden');
+        // Load the video
+        videoIframe.src = 'https://www.youtube.com/embed/lPae0k6VeZc?autoplay=1&mute=1';
+      });
+      
+      closeVideo?.addEventListener('click', () => {
+        // Hide video player and show thumbnail
+        videoPlayer.classList.add('hidden');
+        videoThumbnail.classList.remove('hidden');
+        // Stop video by clearing src
+        videoIframe.src = '';
+      });
+  
+      // Back to top
+      const toTop = document.getElementById('toTop');
+      toTop?.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
+  
+      // Year
+      document.getElementById('year').textContent = new Date().getFullYear();
+    </script>
+  
+  </body></html>
