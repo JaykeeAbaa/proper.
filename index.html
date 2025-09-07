@@ -15,6 +15,11 @@
     <script src="https://unpkg.com/lucide@latest"></script>
   
     <meta name="description" content="Discover modern apartments with safe living, peaceful locations, and great starting prices. Reserve your new home at Proper.">
+    <style>
+      .reveal { opacity: 0; transform: translateY(16px); transition: opacity .7s ease, transform .7s ease; }
+      .reveal.is-visible { opacity: 1; transform: translateY(0); }
+      .lightbox-backdrop { background: rgba(0,0,0,.85); }
+    </style>
   </head>
   <body class="antialiased text-neutral-900 bg-white" style="font-family: Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, Apple Color Emoji, Segoe UI Emoji;">
     <!-- Header -->
@@ -68,14 +73,14 @@
   
     <!-- Hero -->
     <section class="relative pt-24 pb-12 sm:pb-16">
-      <div class="absolute inset-0 -z-10">
-        <img src="images/hero-bg.jpg" alt="Modern property exterior" class="h-full w-full object-cover">
+      <div class="absolute inset-0 -z-10" id="heroParallax" style="perspective: 1px; transform-style: preserve-3d; overflow: hidden;">
+        <img src="images/hero-bg.jpg" alt="Modern property exterior" class="h-full w-full object-cover" style="transform: translateZ(-.4px) scale(1.4);">
         <div class="absolute inset-0 bg-neutral-900/60"></div>
         <div class="absolute inset-0 bg-gradient-to-b from-neutral-900/10 via-neutral-900/40 to-neutral-900/80"></div>
       </div>
   
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="max-w-2xl py-24 sm:py-28">
+        <div class="max-w-2xl py-24 sm:py-28 reveal">
           <h1 class="text-4xl sm:text-5xl lg:text-6xl font-semibold tracking-tight text-white">
             Get Ready. We’re finishing!
           </h1>
@@ -100,7 +105,7 @@
   
       <!-- Feature Bar -->
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="grid grid-cols-1 gap-4 sm:grid-cols-2 lg:grid-cols-4 reveal">
           <div class="rounded-xl border border-white/10 bg-white/5 p-6 text-white backdrop-blur">
             <div class="flex items-center gap-3">
               <span class="inline-flex h-10 w-10 items-center justify-center rounded-lg bg-white/10">
@@ -145,7 +150,7 @@
     <section id="about" class="pt-24 lg:pt-28">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="grid grid-cols-1 gap-12 lg:grid-cols-2">
-          <div>
+          <div class="reveal">
             <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight text-neutral-900">About the project.</h2>
             <p class="mt-4 text-neutral-600">
               Sunlit interiors and efficient plans. Materials chosen for longevity and warmth. From intimate 2‑room homes to expansive family layouts, each residence balances privacy with openness.
@@ -191,7 +196,7 @@
           </div>
   
           <!-- Video Card -->
-          <div class="relative">
+          <div class="relative reveal">
             <div class="group relative overflow-hidden rounded-xl border border-neutral-200">
               <!-- Video Thumbnail (shown by default) -->
               <div id="videoThumbnail" class="relative">
@@ -223,7 +228,7 @@
     <!-- Highlights -->
     <section class="py-20">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 space-y-16">
-        <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center">
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center reveal">
           <div class="order-2 lg:order-1">
             <h3 class="text-2xl sm:text-3xl font-semibold tracking-tight">Architecture &amp; Design</h3>
             <p class="mt-3 text-neutral-600">A calm material palette with natural wood, textured stone, and clean lines. Generous balconies expand living spaces into the outdoors.</p>
@@ -233,7 +238,7 @@
           </div>
         </div>
   
-        <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center">
+        <div class="grid grid-cols-1 gap-8 lg:grid-cols-2 lg:items-center reveal">
           <div>
             <img src="images/interior.jpg" alt="Interior living space" class="w-full rounded-xl border border-neutral-200 object-cover">
           </div>
@@ -253,13 +258,13 @@
           <a href="#" class="text-sm font-medium text-neutral-700 hover:text-neutral-900">Catalog</a>
         </div>
   
-        <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
-          <img src="images/gallery-1.jpg" alt="Exterior view" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
-          <img src="images/gallery-2.jpg" alt="Kitchen interior" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
-          <img src="images/gallery-3.jpg" alt="Bedroom design" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
-          <img src="images/gallery-4.jpg" alt="Living room" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
-          <img src="images/gallery-5.jpg" alt="Modern kitchen" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
-          <img src="images/gallery-6.jpg" alt="Facade closeup" class="h-64 w-full rounded-xl object-cover border border-neutral-200">
+        <div class="mt-8 grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 reveal">
+          <img src="images/gallery-1.jpg" alt="Exterior view" class="h-64 w-full rounded-xl object-cover border border-neutral-200 cursor-zoom-in" data-lightbox="true">
+          <img src="images/gallery-2.jpg" alt="Kitchen interior" class="h-64 w-full rounded-xl object-cover border border-neutral-200 cursor-zoom-in" data-lightbox="true">
+          <img src="images/gallery-3.jpg" alt="Bedroom design" class="h-64 w-full rounded-xl object-cover border border-neutral-200 cursor-zoom-in" data-lightbox="true">
+          <img src="images/gallery-4.jpg" alt="Living room" class="h-64 w-full rounded-xl object-cover border border-neutral-200 cursor-zoom-in" data-lightbox="true">
+          <img src="images/gallery-5.jpg" alt="Modern kitchen" class="h-64 w-full rounded-xl object-cover border border-neutral-200 cursor-zoom-in" data-lightbox="true">
+          <img src="images/gallery-6.jpg" alt="Facade closeup" class="h-64 w-full rounded-xl object-cover border border-neutral-200 cursor-zoom-in" data-lightbox="true">
         </div>
       </div>
     </section>
@@ -269,7 +274,7 @@
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Pricing.</h2>
         <div class="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-4">
-          <div class="rounded-xl border border-neutral-200 p-6">
+          <div class="rounded-xl border border-neutral-200 p-6 reveal">
             <h3 class="text-base font-medium text-neutral-900">Choose your apartment</h3>
             <p class="mt-2 text-sm text-neutral-600">New prices</p>
             <ul class="mt-4 space-y-2 text-sm text-neutral-700">
@@ -284,7 +289,7 @@
           </div>
   
           <!-- Card 1 -->
-          <div class="rounded-xl border border-neutral-200 p-6">
+          <div class="rounded-xl border border-neutral-200 p-6 reveal">
             <p class="text-sm font-medium text-neutral-700">2 Room Apartment</p>
             <div class="mt-2 flex items-baseline gap-2">
               <span class="text-3xl font-semibold tracking-tight">$195,000</span>
@@ -304,7 +309,7 @@
           </div>
   
           <!-- Card 2 (Featured) -->
-          <div class="relative rounded-xl border-2 border-neutral-900 p-6">
+          <div class="relative rounded-xl border-2 border-neutral-900 p-6 reveal">
             <span class="absolute -top-3 left-4 rounded-full bg-neutral-900 px-2 py-1 text-[11px] font-medium tracking-tight text-white">Most popular</span>
             <p class="text-sm font-medium text-neutral-900">3 Room Apartment</p>
             <div class="mt-2 flex items-baseline gap-2">
@@ -325,7 +330,7 @@
           </div>
   
           <!-- Card 3 -->
-          <div class="rounded-xl border border-neutral-200 p-6">
+          <div class="rounded-xl border border-neutral-200 p-6 reveal">
             <p class="text-sm font-medium text-neutral-700">4 Room Apartment</p>
             <div class="mt-2 flex items-baseline gap-2">
               <span class="text-3xl font-semibold tracking-tight">$310,000</span>
@@ -348,7 +353,7 @@
     </section>
   
     <!-- Testimonial -->
-    <section class="py-20 bg-neutral-950">
+    <section class="py-20 bg-neutral-950 reveal">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <div class="relative overflow-hidden rounded-2xl border border-neutral-800 bg-[url('images/hero-bg.jpg')] bg-cover bg-center">
           <div class="absolute inset-0 bg-neutral-900/80"></div>
@@ -364,7 +369,7 @@
     </section>
   
     <!-- FAQ -->
-    <section id="faq" class="py-20">
+    <section id="faq" class="py-20 reveal">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">FAQ.</h2>
         <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-3">
@@ -409,7 +414,7 @@
     </section>
   
     <!-- Contact -->
-    <section id="contact" class="py-20 border-t border-neutral-200">
+    <section id="contact" class="py-20 border-t border-neutral-200 reveal">
       <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
         <h2 class="text-3xl sm:text-4xl font-semibold tracking-tight">Contact.</h2>
         <div class="mt-8 grid grid-cols-1 gap-8 lg:grid-cols-3">
@@ -470,7 +475,7 @@
     </section>
   
     <!-- Closing -->
-    <section class="relative">
+    <section class="relative reveal">
       <div class="absolute inset-0 -z-10">
         <img src="images/closing-bg.jpg" alt="Evening exterior" class="h-full w-full object-cover">
         <div class="absolute inset-0 bg-neutral-900/75"></div>
@@ -486,19 +491,19 @@
           </div>
           <div class="grid grid-cols-4 gap-6">
             <div class="col-span-2 rounded-xl border border-white/10 bg-white/5 p-6 backdrop-blur">
-              <p class="text-3xl font-semibold tracking-tight">54</p>
+              <p class="text-3xl font-semibold tracking-tight"><span class="counter" data-to="54">0</span></p>
               <p class="mt-1 text-sm text-neutral-200">Properties</p>
             </div>
             <div class="col-span-2 rounded-xl border border-white/10 bg-white/5 p-6 backdrop-blur">
-              <p class="text-3xl font-semibold tracking-tight">21</p>
+              <p class="text-3xl font-semibold tracking-tight"><span class="counter" data-to="21">0</span></p>
               <p class="mt-1 text-sm text-neutral-200">Employees</p>
             </div>
             <div class="col-span-2 rounded-xl border border-white/10 bg-white/5 p-6 backdrop-blur">
-              <p class="text-3xl font-semibold tracking-tight">48</p>
+              <p class="text-3xl font-semibold tracking-tight"><span class="counter" data-to="48">0</span></p>
               <p class="mt-1 text-sm text-neutral-200">Referrals</p>
             </div>
             <div class="col-span-2 rounded-xl border border-white/10 bg-white/5 p-6 backdrop-blur">
-              <p class="text-3xl font-semibold tracking-tight">17</p>
+              <p class="text-3xl font-semibold tracking-tight"><span class="counter" data-to="17">0</span></p>
               <p class="mt-1 text-sm text-neutral-200">Patios</p>
             </div>
           </div>
@@ -520,6 +525,120 @@
   
   
     <script>
+      // Smooth anchor scrolling + active nav link (desktop + mobile)
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener('click', (e) => {
+          const href = anchor.getAttribute('href');
+          if (!href || href === '#') return;
+          const target = document.querySelector(href);
+          if (!target) return;
+          e.preventDefault();
+          const y = target.getBoundingClientRect().top + window.pageYOffset - 72;
+          window.scrollTo({ top: y, behavior: 'smooth' });
+          // Close mobile menu after navigation
+          const mobileMenu = document.getElementById('mobileMenu');
+          const mobileBtn = document.getElementById('mobileMenuBtn');
+          if (mobileMenu && !mobileMenu.classList.contains('hidden')) {
+            mobileMenu.classList.add('hidden');
+            if (mobileBtn) {
+              mobileBtn.innerHTML = '<i data-lucide="menu" class="h-5 w-5"></i>';
+              if (window.lucide) lucide.createIcons();
+            }
+          }
+        });
+      });
+
+      const sections = ['#about', '#gallery', '#pricing', '#faq', '#contact'];
+      const navLinks = Array.from(document.querySelectorAll('header nav a, #mobileMenu a[href^="#"]'));
+      const observerActive = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            navLinks.forEach((l) => l.classList.remove('text-neutral-900'));
+            const link = navLinks.find((l) => l.getAttribute('href') === `#${entry.target.id}`);
+            if (link) link.classList.add('text-neutral-900');
+          }
+        });
+      }, { rootMargin: '-40% 0px -55% 0px', threshold: 0 });
+      sections.forEach((id) => {
+        const el = document.querySelector(id);
+        if (el) observerActive.observe(el);
+      });
+
+      // Reveal on scroll
+      const revealObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+      document.querySelectorAll('.reveal').forEach((el) => revealObserver.observe(el));
+
+      // Hero parallax subtle tilt on scroll (disabled on small screens or reduced motion)
+      const heroParallax = document.getElementById('heroParallax');
+      const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const isSmallScreen = window.matchMedia('(max-width: 640px)').matches;
+      if (heroParallax && !prefersReduced && !isSmallScreen) {
+        window.addEventListener('scroll', () => {
+          const y = window.scrollY * 0.12;
+          heroParallax.style.transform = `translateY(${y}px)`;
+        }, { passive: true });
+      }
+
+      // Lightbox for gallery
+      const lightboxImgs = document.querySelectorAll('[data-lightbox="true"]');
+      let lightboxEl;
+      function openLightbox(src, alt) {
+        if (!lightboxEl) {
+          lightboxEl = document.createElement('div');
+          lightboxEl.className = 'fixed inset-0 z-[999] hidden items-center justify-center p-4';
+          lightboxEl.innerHTML = `
+            <div class="absolute inset-0 lightbox-backdrop"></div>
+            <button class="absolute top-6 right-6 h-10 w-10 rounded-full bg-white text-neutral-900 shadow"><i data-lucide="x" class="m-auto h-5 w-5"></i></button>
+            <img class="relative max-h-[85vh] w-auto max-w-[92vw] rounded-lg border border-neutral-700 object-contain shadow-2xl" alt="" />
+          `;
+          document.body.appendChild(lightboxEl);
+          lightboxEl.querySelector('button').addEventListener('click', () => closeLightbox());
+          lightboxEl.addEventListener('click', (e) => { if (e.target === lightboxEl.firstElementChild) closeLightbox(); });
+        }
+        const img = lightboxEl.querySelector('img');
+        img.src = src; img.alt = alt || '';
+        lightboxEl.classList.remove('hidden');
+        if (window.lucide) lucide.createIcons();
+        document.body.style.overflow = 'hidden';
+      }
+      function closeLightbox() {
+        if (!lightboxEl) return;
+        lightboxEl.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+      lightboxImgs.forEach((img) => {
+        img.addEventListener('click', () => openLightbox(img.src, img.alt));
+      });
+      document.addEventListener('keydown', (e) => { if (e.key === 'Escape') closeLightbox(); });
+
+      // Animated counters in closing section
+      const counters = document.querySelectorAll('.counter');
+      const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          const to = parseInt(el.getAttribute('data-to') || '0', 10);
+          const duration = 1100;
+          const start = performance.now();
+          const from = 0;
+          function tick(now) {
+            const p = Math.min(1, (now - start) / duration);
+            const eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = Math.floor(from + (to - from) * eased).toString();
+            if (p < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+          counterObserver.unobserve(el);
+        });
+      }, { threshold: 0.4 });
+      counters.forEach((c) => counterObserver.observe(c));
       // Icons
       window.addEventListener('DOMContentLoaded', () => {
         if (window.lucide) lucide.createIcons();
